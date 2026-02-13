@@ -1,0 +1,7 @@
+streamlit
+gTTS
+pydub
+python-dotenv
+langdetect
+numpy
+textblob

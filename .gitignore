@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated audio files
+assets/output/*.mp3
+
+# Streamlit cache
+.streamlit/
